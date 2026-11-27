@@ -4,7 +4,7 @@ I'm Piyusha, a software engineer based in Toronto. I'm Co-Founder and Lead Engin
 
 I came to software from analysis, which is probably why I don't trust a number until I've traced it back to where it came from. I'm certified in IBM Generative AI Engineering, and I build with AI tooling in the loop every day, treating what it writes as a draft to review rather than output to accept.
 
-Outside of code I'm a solo violinist, a long-time F1 fan, and far too interested in the science behind a recipe. I speak five languages.
+Outside of code, I'm passionate about being athletic, a long-time F1 fan, and far too interested in the science behind a recipe. I speak five languages.
 
 Currently open to junior software engineering roles in Toronto or remote.
 
@@ -23,8 +23,6 @@ Currently open to junior software engineering roles in Toronto or remote.
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Qt](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-
-Also spaCy for entity extraction and SQLAlchemy as the ORM layer.
 
 **Data**
 
